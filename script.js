@@ -6,7 +6,7 @@ const texts = [
     "Aspiring Software Developer",
     "Java Developer",
     "DSA Enthusiast",
-    "Angular Learner"
+    "SpringBoot Learner"
 ];
 
 let textIndex = 0;
